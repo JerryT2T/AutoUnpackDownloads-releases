@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "app": "autounpackdownloads",
+  "name": "AutoUnpackDownloads",
+  "version": "1.1.0",
+  "channel": "alpha",
+  "tag": "v1.1.0",
+  "sourceRepo": "JerryT2T/AutoUnpackDownloads",
+  "sourceCommit": "206927fe278dad0775e2aeb1958c87e6bdf5b1fa",
+  "publishedAt": "2026-12-06T13:42:36.601Z",
+  "notesUrl": "https://github.com/JerryT2T/AutoUnpackDownloads-releases/releases/tag/v1.1.0",
+  "assets": [
+    {
+      "name": "AutoUnpackDownloads-portable-x64.zip",
+      "kind": "portable",
+      "size": 1618215,
+      "sha256": "2324836e44581c6ae06feb251c6a4a85b4651861f7416cf806a5156653e87b50",
+      "url": "https://github.com/JerryT2T/AutoUnpackDownloads-releases/releases/download/v1.1.0/AutoUnpackDownloads-portable-x64.zip"
+    },
+    {
+      "name": "AutoUnpackDownloads-x64.exe",
+      "kind": "exe",
+      "size": 3664384,
+      "sha256": "0eb023882a8d2ca1f3ebe285185d53e18a1da5c2d3fb25f7c0eb7745a5863ef5",
+      "url": "https://github.com/JerryT2T/AutoUnpackDownloads-releases/releases/download/v1.1.0/AutoUnpackDownloads-x64.exe"
+    }
+  ]
+}
